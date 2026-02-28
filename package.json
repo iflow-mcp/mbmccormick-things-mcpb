@@ -1,9 +1,12 @@
 {
-  "name": "things-mcpb",
+  "name": "@iflow-mcp/mbmccormick-things-mcpb",
   "version": "1.5.2",
   "type": "module",
   "description": "Claude Desktop Extension for Things, the award-winning personal task manager",
   "main": "server/index.js",
+  "bin": {
+    "iflow-mcp-mbmccormick-things-mcpb": "./server/index.js"
+  },
   "scripts": {
     "start": "npm run build && node server/index.js",
     "dev": "npm run build && DEBUG=true node server/index.js",
